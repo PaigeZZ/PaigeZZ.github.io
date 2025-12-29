@@ -3,7 +3,7 @@
 ### First-Author Publications
 1. **Zhuang P\***, et al.  
    **Trimodal AI integrating mp-MRI, biopsy whole-slide images and clinical data for upfront prognostic stratification in locally advanced rectal cancer.**  
-   *npj Digital Medicine*, **Invited Resubmission**, 2025.  
+   *Manuscript under revision, 2025.*, **(Targeting eClinicalMedicine - Part of The Lancet Discovery Science).** 
    *(A multimodal prognostic model achieving robust and externally validated survival prediction.)*
 
 2. **Zhuang P\***, et al.  
